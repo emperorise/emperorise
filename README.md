@@ -1,55 +1,40 @@
-# 👋 Welcome to My GitHub! I'm Israel Uzoagba
+# Chibuike Israel Uzoagba
 
-I'm a passionate **Cybersecurity Expert**, **Network Engineer**, and **IT Professional** based in Abuja, Nigeria. With a strong foundation in securing digital systems and optimizing networks, I specialize in cybersecurity, penetration testing, and network administration. Currently, I'm expanding my skill set by diving deeper into **Python** for automation, scripting, and cybersecurity tool development.
+I teach cybersecurity at **IZYCOM Consults Ltd** in Abuja, Nigeria. In my labs, students use network evidence to work out what happened and explain what users should do next.
 
-🔒 **My Mission**: To build secure, resilient, and innovative solutions that protect critical infrastructure and empower organizations to thrive in the digital age.
+[Browse my repositories](https://github.com/emperorise?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/ciu/) · [Email me](mailto:israel.uzoagba@outlook.com)
 
----
+## What I work on
 
-## 🚀 What I’m Working On
-- 🔍 Developing cybersecurity tools and scripts using **Python** to automate threat detection and vulnerability assessments.
-- 🌐 Designing and securing network architectures for optimal performance and resilience.
-- 🧠 Researching **Cyber-Physical Attack Graphs (CPAGs)** and AI-driven security solutions for critical infrastructure.
-- 🛠️ Building hands-on labs for cybersecurity training, including tools like **Kali Linux**, **Nmap**, **SpiderFoot**, and **Maltego**.
+- **Network defence** — I use Wireshark to check how firewall rules and VPN settings affect access.
+- **Incident response** — I help teams build a timeline from logs and verify that users can resume work.
+- **Research** — I study how failures spread through critical infrastructure using cyber-physical attack graphs.
 
-## 🌱 Skills & Expertise
-- **Networking**: TCP/IP, DNS, DHCP, Active Directory, VPNs, Cisco & MikroTik configurations
-- **Cybersecurity**: Penetration testing, OSINT, threat intelligence, vulnerability assessments
-- **Programming**: Python (scripting, automation), Bash, PowerShell
-- **Tools**: Wireshark, Metasploit, Burp Suite, Nessus, Splunk, Docker
-- **Cloud Platforms**: AWS, Azure (learning), Google Cloud
-- **Other**: Linux administration, Git, DevOps practices
+## Five-minute exercise · When the portal goes offline
 
-## 💻 Featured Projects
-- **[Network Scanner](https://github.com/cuzoisrael/network-scanner)**: A Python-based tool for scanning and analyzing network vulnerabilities using Nmap and custom scripts.
-- **[OSINT Automation](https://github.com/cuzoisrael/osint-automation)**: A SpiderFoot-based project for automated reconnaissance and threat intelligence gathering.
-- **[Active Directory Lab](https://github.com/cuzoisrael/ad-lab)**: A Windows Server 2025 setup for secure AD configuration and GPO management.
-- **[Penetration Testing Lab](https://github.com/cuzoisrael/pen-test-lab)**: A Kali Linux-based lab using DVWA and Metasploitable to simulate OWASP WSTG and MITRE ATT&CK methodologies.
+A training portal goes offline at **10:00 WAT**, ten minutes before a deadline. Some learners clicked **Submit** but never saw a receipt.
 
-*Explore more on my [Repositories](https://github.com/cuzoisrael?tab=repositories) page!*
+1. Choose who will check submission records and who will update learners.
+2. Pick a channel learners can reach while the portal is down. Draft a message with one clear action and a time for the next update.
+3. Ask a learner to explain what to do and when they will hear from you. Can they answer both questions without signing in?
 
-## 💞️ Let’s Collaborate!
-I’m eager to work with others on:
-- Cybersecurity projects (e.g., threat modeling, secure coding, incident response)
-- Network optimization and automation scripts
-- Open-source tools for penetration testing and OSINT
-- Research in AI-driven cybersecurity or quantum cryptography
+<details>
+<summary>Compare your message with a sample response</summary>
 
-Feel free to reach out via:
-- 📫 **GitHub**: @cuzoisrael
-- 📧 **Email**: israel.uzoagba@outlook.com
-- 💼 **LinkedIn**: https://www.linkedin.com/in/ciu/
+> We’re checking reports that the training portal is unavailable. Save a local copy of your work if you can. If you already clicked Submit, please wait before sending it again. We’ll post an update here by 10:10 WAT about submissions and the deadline.
 
-## 🌟 Fun Facts
-- I’m a mentor passionate about teaching cybersecurity to students and professionals.
-- Member of the **Young African Leaders Initiative** and **Rotary Club**, driving community impact.
-- When I’m not coding or securing systems, I enjoy exploring new tech trends and contributing to open-source communities.
+**After recovery**, check which submissions arrived, tell learners how to verify receipt and give anyone still affected a way to get help.
 
----
+</details>
 
-*“Security is not a product, but a process.”*  
-Let’s connect and build a safer digital world together! 🚀
+## Open-source references
 
-<!---
-This README is crafted to showcase my journey in cybersecurity and networking. Check out my repositories for hands-on projects and contributions!
---->
+These are forks of community projects.
+
+- [Open vSwitch](https://github.com/emperorise/ovs) by **openvswitch** — virtual switching and network segmentation.
+- [django-mfa2](https://github.com/emperorise/django-mfa2) by **mkalioby** — multifactor authentication for Django.
+- [Cloudflare Gateway and Pi-hole scripts](https://github.com/emperorise/cloudflare-gateway-pihole-scripts) by **mrrfv** — DNS filtering and blocklists.
+
+## Work with me
+
+For training, consulting or research, [email me](mailto:israel.uzoagba@outlook.com) about your team and the problem you want to solve. Please leave out credentials, private logs and client data.
